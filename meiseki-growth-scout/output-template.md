@@ -37,6 +37,24 @@ Every opportunity in the daily list must include all of these fields, in this or
 
 ---
 
+## Standing Practice: Master Pipeline Spreadsheet (confirmed Aug 2026)
+
+No Google Sheets connector is available in this environment (checked via `ListConnectors` / `SearchMcpRegistry` — only Google Drive exists, and it's file-level only, no cell/row-level sheet editing). The agreed workaround, confirmed by the user: maintain a local master `.xlsx` file and send the whole file via `SendUserFile` after each run, rather than a live-synced Sheet.
+
+**File**: `meiseki-pipeline.xlsx` in the session scratchpad (recreate in the current session's scratchpad if it isn't present — check for it first rather than assuming a path from a prior session). One row per opportunity, one tab (`Pipeline`), columns in this exact order:
+
+`Date Added | Company | Bucket | Region | Industry | Stage / Round | Employees | Decision-maker | Title | Email | LinkedIn | Website | Recent Buying Trigger | Why They're a Strong Fit | Business Challenges Meiseki Could Solve | Recommended First Outreach Angle | Conversation Starter | Urgency (1-10) | Budget Fit (1-10) | Intro Path | Status`
+
+Every run:
+1. Load the existing `meiseki-pipeline.xlsx` if the user has one from a prior run in this conversation (don't recreate from scratch and lose earlier rows).
+2. **Append** new rows for today's opportunities — never overwrite or remove existing rows. `Status` for new rows defaults to `"Not yet contacted"`; never touch `Status` on existing rows (that's the user's field to edit in their own copy).
+3. Keep formatting consistent with prior runs: bold white-on-dark header row, bucket-colored fill on the Bucket column (Direct Client = light green, Referral Partner = light indigo, Trigger Opportunity = light red), Arial 10pt body, frozen header row, autofilter, wrapped text on the long narrative columns.
+4. Send the whole updated file via `SendUserFile` each time — this is the deliverable, not just the artifact.
+
+**Known limitation to keep surfacing, not paper over**: this is one-way. The agent has no read access to the user's actual Google Sheet, so if they mark a row "Contacted" or "Closed" in their own copy, the next day's file won't know that and will re-send that row with `Status = "Not yet contacted"` unless the user tells the agent what changed. Don't silently overwrite a status the user might have set — ask if unsure, and mention this limitation again if the user seems to expect live two-way sync.
+
+---
+
 ## Field Notes for Logging to Apollo (once confirmed)
 
 When the user confirms an opportunity should be logged:
