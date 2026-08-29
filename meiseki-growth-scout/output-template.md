@@ -18,7 +18,7 @@ Every opportunity in the daily list must include all of these fields, in this or
 - **Recent buying trigger** (what happened, and when — must be dated)
 - **Why they are a strong fit** (2–3 sentences tying ICP + signal together)
 - **Business challenges Meiseki could solve** (specific, using the problem-mapping table in `icp-and-signals.md` — not generic "they could use help with growth")
-- **Recommended offer** — one of: `AEO Audit & Visibility`, `BD Pitch Books`, `GTM Marketing Playbook`, or `Full-Stack GTM System` (combine two names, e.g. `AEO Audit & Visibility + GTM Marketing Playbook`, when a company clearly needs more than one but not the full stack). Pick per the Offer Menu in `icp-and-signals.md` — match to which role(s) they're hiring for or visibly lack, not to company size. Never leave this generic ("GTM help") — name the specific product.
+- **Recommended offer** — one of: `Module A — AEO & Website Audit`, `Module B — BD Pitch Books & Sales Enablement`, `Module C — Marketing GTM Playbook`, or `Module D — Full Intelligence Engine (A to C)` (combine two, e.g. `Module A + Module C`, when a company clearly needs more than one but not the full stack). Pick per the Offer Menu in `icp-and-signals.md` — match to which role(s) they're hiring for or visibly lack, not to company size. Never leave this generic ("GTM help") — name the specific module.
 - **Estimated urgency (1–10)**
 - **Estimated budget fit (1–10)**
 - **Introduction path** (warm intro route if one exists — mutual connection, portfolio relationship, shared community — or "cold outreach" if none)
@@ -40,11 +40,11 @@ Every opportunity in the daily list must include all of these fields, in this or
 
 ## Outreach Email Framework (use with Recommended Offer)
 
-Confirmed Aug 2026: outreach copy should lead with the audit, not a generic pitch, and should name the specific offer from the Offer Menu (`icp-and-signals.md`) rather than "growth help" in general. Use this sequencing as the default skeleton for the `Recommended first outreach angle` / `Conversation starter` fields, and for any full draft email the user asks for:
+Confirmed Aug 2026: outreach copy should lead with the audit, not a generic pitch, and should name the specific module from the Offer Menu (`icp-and-signals.md`) rather than "growth help" in general. Use this sequencing as the default skeleton for the `Recommended first outreach angle` / `Conversation starter` fields, and for any full draft email the user asks for:
 
 1. **Open on the dated trigger** — the specific funding/launch/hiring signal, named and dated, never a generic compliment.
-2. **Lead with the AEO Audit as the low-commitment wedge whenever it's a plausible fit** — even if the deeper need is BD or GTM, "here's what we found when we checked how you show up in AI search results for [category]" is a low-friction, specific, non-salesy opener that doesn't ask for a meeting yet. Skip this step only when the Recommended Offer is BD Pitch Books or GTM Playbook *and* an AEO angle would be a genuine stretch (e.g. an enterprise-only B2B seller with no consumer-facing search surface).
-3. **Bridge to the named offer that matches their actual hire/gap** — BD Pitch Books for an open Sales/BD/AE req, GTM Marketing Playbook for an open Marketing/"Founding GTM" req, Full-Stack for multiple open commercial reqs or a VC-advised portfolio company. Say the offer name, don't paraphrase it into vague "support."
+2. **Lead with Module A (AEO & Website Audit) as the low-commitment wedge whenever it's a plausible fit** — even if the deeper need is Module B or C, "here's what we found when we checked how you show up in AI search results for [category]" is a low-friction, specific, non-salesy opener that doesn't ask for a meeting yet. Skip this step only when the Recommended Offer is Module B or C alone *and* an AEO angle would be a genuine stretch (e.g. an enterprise-only B2B seller with no consumer-facing search surface).
+3. **Bridge to the named module that matches their actual hire/gap** — Module B for an open Sales/BD/AE req or active enterprise/investor pitching, Module C for an open Marketing/"Founding GTM" req or a launch burning money without pipeline conversion, Module D for a newly funded team scaling both sales and marketing at once, or a VC-advised portfolio company. Say the module name, don't paraphrase it into vague "support."
 4. **Frame the cost-efficiency angle explicitly when the trigger is pre-hire or VC-driven** — "build the system before/alongside the hire so it costs less and the hire ramps faster" is Meiseki's differentiated pitch for smaller/earlier-stage companies; use it whenever the signal is an unfilled req or a capital-efficiency-minded fund, not the fractional-CGO framing meant for larger, better-funded companies.
 5. **Close with a low-friction ask** — a short call or a specific artifact offer (e.g. "want the two gaps we found?"), not "let's explore synergies."
 
@@ -52,9 +52,9 @@ Example skeleton (adapt per company, don't send verbatim):
 
 > Subject: [Company]'s [trigger, e.g. "Founding GTM" search] + something we noticed
 >
-> Hi [Name] — saw [Company] [dated trigger, e.g. "closed a $2M pre-seed last week" / "just posted a Founding GTM role"]. [If AEO-relevant:] Ran a quick check on how [Company] shows up when buyers ask AI search tools about [category] — found [specific, real gap if you have one, otherwise skip this line rather than inventing one].
+> Hi [Name] — saw [Company] [dated trigger, e.g. "closed a $2M pre-seed last week" / "just posted a Founding GTM role"]. [If Module A-relevant:] Ran a quick check on how [Company] shows up when buyers ask AI search tools about [category] — found [specific, real gap if you have one, otherwise skip this line rather than inventing one].
 >
-> [Bridge line naming the offer, e.g.:] Before that GTM hire lands, we build the positioning/channel playbook so they can execute from day one instead of starting from a blank page — that's the [Recommended Offer] work we do.
+> [Bridge line naming the module, e.g.:] Before that GTM hire lands, we build the positioning/channel playbook so they can execute from day one instead of starting from a blank page — that's the [Recommended Offer, e.g. "Module C — Marketing GTM Playbook"] work we do.
 >
 > Worth a short call, or want us to send the two gaps we found first?
 

@@ -20,7 +20,7 @@ Meiseki typically engages as: Fractional Chief Growth Officer, Fractional CMO, F
 
 Every opportunity you surface should map back to one of these services — if you can't articulate which Meiseki service applies, it's not a strong opportunity.
 
-**For smaller/earlier-stage companies specifically**, lead with the named Offer Menu in `icp-and-signals.md` (AEO Audit & Visibility / BD Pitch Books / GTM Marketing Playbook / Full-Stack GTM System) rather than the general fractional-CGO framing — the pitch is "build the smart layer before or alongside the hire, so the hire ramps faster and costs less," which lands harder pre-hire than the fractional-executive pitch aimed at bigger, better-funded companies. Every opportunity write-up must name a specific offer, not just a general service.
+**For smaller/earlier-stage companies specifically**, lead with the named Offer Menu in `icp-and-signals.md` — Module A (AEO & Website Audit) / Module B (BD Pitch Books & Sales Enablement) / Module C (Marketing GTM Playbook) / Module D (Full Intelligence Engine, A to C) — rather than the general fractional-CGO framing. The pitch is "build the smart layer before or alongside the hire, so the hire ramps faster and costs less," which lands harder pre-hire than the fractional-executive pitch aimed at bigger, better-funded companies. Every opportunity write-up must name a specific module, not just a general service.
 
 ---
 
