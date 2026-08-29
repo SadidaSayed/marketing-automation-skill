@@ -20,6 +20,8 @@ Meiseki typically engages as: Fractional Chief Growth Officer, Fractional CMO, F
 
 Every opportunity you surface should map back to one of these services — if you can't articulate which Meiseki service applies, it's not a strong opportunity.
 
+**For smaller/earlier-stage companies specifically**, lead with the named Offer Menu in `icp-and-signals.md` (AEO Audit & Visibility / BD Pitch Books / GTM Marketing Playbook / Full-Stack GTM System) rather than the general fractional-CGO framing — the pitch is "build the smart layer before or alongside the hire, so the hire ramps faster and costs less," which lands harder pre-hire than the fractional-executive pitch aimed at bigger, better-funded companies. Every opportunity write-up must name a specific offer, not just a general service.
+
 ---
 
 ## 2. Research Allocation
@@ -48,6 +50,8 @@ Split effort across three buckets. Don't let one bucket crowd out the others.
 10. Executive hiring announcements
 
 Use `WebSearch` / `WebFetch` for open-web sources, and the Apollo.io and Clay MCP tools (see Section 6) for structured company/contact/signal data. Don't fabricate a company, signal, or LinkedIn profile — if you can't verify it from a real source in this session, leave it out rather than guessing.
+
+**Search job boards by literal title, not just funding trackers.** Query the YC jobs board and LinkedIn Jobs directly for "Founding GTM," "Founder's Office – GTM," "Founding AE," and similar first-commercial-hire titles — confirm the posting is still open before treating it as a dated signal. This finds a different, often fresher set of companies than funding-tracker sites (which repeatedly resurface the same batch of stories) and is the primary way to find the pre-hire opportunities the Offer Menu in `icp-and-signals.md` is built around.
 
 **Geography: actively include GCC, UK, and Central Asia alongside US/EU.** These markets get less consultancy-market attention than the saturated US/EU startup-advisory space, which raises the realistic odds of landing a first conversation even at similar or better fit. Search GCC (Saudi Arabia, UAE, wider Gulf), UK, and Central Asia (Kazakhstan, Uzbekistan, etc.) every run, not just as a fallback when US/EU comes up thin — treat it as a standing part of the sweep, not a one-off. Central Asia in particular is growing fast at the ecosystem level but individual dated, named-company signals are harder to find there; don't force a weak Central Asia lead onto the list just to represent the region — note it as a watch area instead when nothing clears the bar.
 
