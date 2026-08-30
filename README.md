@@ -10,6 +10,7 @@ A Claude skill: a generic, tool-agnostic playbook for designing and running mark
 - **Segmentation & lead scoring** — fit vs. engagement axes, decay logic, common scoring mistakes
 - **Campaign types reference** — welcome/onboarding, nurture/drip, abandonment, re-engagement, win-back, lifecycle/milestone, transactional-adjacent
 - **Metrics & reporting** — what to measure per lifecycle stage, and how to report results credibly rather than as vanity metrics
+- **Contact discovery & decision-maker enrichment** — turning a qualified prospect company into an outreach-ready account: buyer identification by company size, contact sourcing/verification, verified email and LinkedIn, contact-priority tagging (buyer/champion/influencer), personalisation signal, and outreach hypothesis
 
 This is intentionally platform-agnostic — the same strategy applies whether execution happens in HubSpot, Marketo, ActiveCampaign, Klaviyo, Customer.io, Braze, Zapier/Make, or a custom system.
 
@@ -19,9 +20,10 @@ This is intentionally platform-agnostic — the same strategy applies whether ex
 - `templates.md` — sequence structures and copy skeletons by campaign type (generic placeholders — fill in brand/product specifics before sending)
 - `segmentation-scoring.md` — segmentation frameworks and lead scoring model design
 - `metrics.md` — what to measure per lifecycle stage, benchmark ranges, and reporting discipline
+- `contact-discovery-enrichment.md` — turning a qualified company into an outreach-ready account: buyer identification, contact sourcing/verification, personalisation signal, and outreach hypothesis
 
 ## How to use
 
 Before applying this to a specific product, establish (from the user or the conversation) what's in `SKILL.md` Section 1: what's being sold and how it's bought, what trigger data is actually available, and which platform (if any) will execute the automation.
 
-Upload all four files in this repo (keep them together, flat, no subfolder) as a skill in Claude, or point Claude at this repo directly.
+Upload all five files in this repo (keep them together, flat, no subfolder) as a skill in Claude, or point Claude at this repo directly.

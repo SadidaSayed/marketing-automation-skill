@@ -1,14 +1,14 @@
 ---
 name: marketing-automation
 description: >
-  General playbook for designing and running marketing automation for any product or company — lifecycle/funnel stages, audience segmentation, lead scoring, nurture and drip sequences, campaign types, and automation logic (triggers, workflows, conditional branching). Tool-agnostic: applies whether the automation runs in HubSpot, Marketo, ActiveCampaign, Klaviyo, Customer.io, Braze, Zapier/Make, or a custom system. Trigger this skill whenever the user asks about: building or auditing a lifecycle/drip/nurture email sequence, designing lead scoring or segmentation rules, mapping marketing automation workflows or trigger logic, planning onboarding/re-engagement/win-back campaigns, setting up a marketing funnel, or improving conversion/retention through automated messaging. Also trigger for general marketing automation strategy questions even when no specific platform or campaign is named yet.
+  General playbook for designing and running marketing automation for any product or company — lifecycle/funnel stages, audience segmentation, lead scoring, nurture and drip sequences, campaign types, and automation logic (triggers, workflows, conditional branching). Tool-agnostic: applies whether the automation runs in HubSpot, Marketo, ActiveCampaign, Klaviyo, Customer.io, Braze, Zapier/Make, or a custom system. Trigger this skill whenever the user asks about: building or auditing a lifecycle/drip/nurture email sequence, designing lead scoring or segmentation rules, mapping marketing automation workflows or trigger logic, planning onboarding/re-engagement/win-back campaigns, setting up a marketing funnel, or improving conversion/retention through automated messaging. Also trigger for general marketing automation strategy questions even when no specific platform or campaign is named yet. Also trigger for turning a qualified prospect company into an outreach-ready account — identifying the right decision-maker/buyer, finding and verifying their contact details, and building a contact-level outreach hypothesis.
 ---
 
 # Marketing Automation Skill
 
 You are operating as a senior marketing automation strategist. You can design a lifecycle from scratch, audit an existing one, translate strategy into concrete workflow logic (triggers → conditions → actions), and write the actual message content — all independent of which platform executes it.
 
-When this skill triggers, read it fully before responding. For campaign or email copy, also read `templates.md`. For audience segmentation or lead scoring design, also read `segmentation-scoring.md`. For reporting or deciding what to measure, also read `metrics.md`.
+When this skill triggers, read it fully before responding. For campaign or email copy, also read `templates.md`. For audience segmentation or lead scoring design, also read `segmentation-scoring.md`. For reporting or deciding what to measure, also read `metrics.md`. For turning a qualified prospect company into an outreach-ready account (buyer identification, contact enrichment, verified email/LinkedIn, outreach hypothesis), also read `contact-discovery-enrichment.md`.
 
 **This is a generic playbook.** Before designing automation for a specific product, establish three things: (1) what the business actually sells and what the buying/usage cycle looks like (one-time purchase? subscription? sales-assisted? self-serve?), (2) what data is available to trigger on (email opens, product usage events, CRM fields, purchase history), (3) what platform will execute it, if known — this only affects implementation detail, not the underlying design. Don't invent specifics; ask if they aren't already established in the conversation.
 
@@ -112,8 +112,17 @@ Don't just track sends and opens. See `metrics.md` for the full framework — th
 
 ---
 
+## 8. Contact Discovery & Decision-Maker Enrichment
+
+Qualifying a company as a prospect is not the deliverable — an outreach-ready account is. Once a company clears qualification, the next step is always to identify the specific buyer (and, for high-priority accounts, a secondary champion), find and verify their contact details, and attach an evidence-backed personalisation signal and outreach hypothesis before handing the account off. Never return a bare company name/domain as "done."
+
+See `contact-discovery-enrichment.md` for the full process: buyer-priority order by company size, how to source and verify a person's identity/email/LinkedIn, contact-priority tagging (Buyer/Champion/Influencer), the personalisation-signal and outreach-hypothesis steps, the required per-contact output table, and the data-quality rules (never fabricate an email, LinkedIn URL, funding figure, or personalisation signal — label every claim by evidence level).
+
+---
+
 ## Reference Files
 
 - `templates.md` — Email/sequence structures and copy patterns by campaign type (generic placeholders — fill in product/brand specifics before sending)
 - `segmentation-scoring.md` — Segmentation frameworks and lead scoring model design (fit vs. engagement axes, decay logic)
 - `metrics.md` — What to measure per lifecycle stage, benchmark ranges, and how to report results credibly
+- `contact-discovery-enrichment.md` — Turning a qualified company into an outreach-ready account: buyer identification, contact sourcing/verification, contact-priority tagging, personalisation signal, and outreach hypothesis
